@@ -28,3 +28,4 @@ This portfolio presents my work in artificial intelligence, robotics, and full s
 - Location: Lahore, Pakistan
 
 Originally created in December 2023 and fully updated in December 2026.
+Last updated: 13 December 2026.
